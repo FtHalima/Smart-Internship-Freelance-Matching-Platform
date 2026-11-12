@@ -233,8 +233,9 @@ Add screenshots before final submission:
 
 ## Team Members
 
-- HICHAM MAHBOUB
-- Supervisor: To be confirmed
+- Halima ftati
+
+
 
 ## Academic Notes
 
